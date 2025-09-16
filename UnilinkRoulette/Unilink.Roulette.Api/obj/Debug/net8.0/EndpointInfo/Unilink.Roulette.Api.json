@@ -1,0 +1,227 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Unilink.Roulette.Api",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Balances/{name}": {
+      "get": {
+        "tags": [
+          "Balances"
+        ],
+        "parameters": [
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Balances/save": {
+      "post": {
+        "tags": [
+          "Balances"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BalanceSaveRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BalanceSaveRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BalanceSaveRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BalanceResponseDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Prize": {
+      "post": {
+        "tags": [
+          "Prize"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrizeRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrizeRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrizeRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Roulette/spin": {
+      "get": {
+        "tags": [
+          "Roulette"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BalanceResponseDto": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "balance": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BalanceSaveRequestDto": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "amountDelta": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BetKind": {
+        "enum": [
+          "ColorOnly",
+          "ParityAndColor",
+          "NumberAndColor"
+        ],
+        "type": "string"
+      },
+      "ColorType": {
+        "enum": [
+          "Red",
+          "Black"
+        ],
+        "type": "string"
+      },
+      "ParityType": {
+        "enum": [
+          "Even",
+          "Odd"
+        ],
+        "type": "string"
+      },
+      "PrizeRequestDto": {
+        "type": "object",
+        "properties": {
+          "betKind": {
+            "$ref": "#/components/schemas/BetKind"
+          },
+          "betAmount": {
+            "type": "number",
+            "format": "double"
+          },
+          "number": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "color": {
+            "$ref": "#/components/schemas/ColorType"
+          },
+          "parity": {
+            "$ref": "#/components/schemas/ParityType"
+          },
+          "spinNumber": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "spinColor": {
+            "$ref": "#/components/schemas/ColorType"
+          },
+          "spinParity": {
+            "$ref": "#/components/schemas/ParityType"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

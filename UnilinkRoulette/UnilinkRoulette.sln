@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Unilink.Roulette.Domain", "Unilink.Roulette.Domain", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Unilink.Roulette.Application", "Unilink.Roulette.Application", "{6B664F07-26A4-4ACD-BF37-E078E8BC5E96}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Unilink.Roulette.Infrastructure", "Unilink.Roulette.Infrastructure", "{7996402A-4BF5-46FA-A291-D537AE1E9C41}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Unilink.Roulette.Api", "Unilink.Roulette.Api", "{411EF3B6-39FF-4823-988D-FA9C16ACB98B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unilink.Roulette.Domain", "Unilink.Roulette.Domain\Unilink.Roulette.Domain.csproj", "{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unilink.Roulette.Application", "Unilink.Roulette.Application\Unilink.Roulette.Application.csproj", "{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unilink.Roulette.Infrastructure", "Unilink.Roulette.Infrastructure\Unilink.Roulette.Infrastructure.csproj", "{C208B749-A02F-40AF-A34C-90A4ECA8E36D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unilink.Roulette.Api", "Unilink.Roulette.Api\Unilink.Roulette.Api.csproj", "{C8313DDF-8A79-4337-8866-397F9198935F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C208B749-A02F-40AF-A34C-90A4ECA8E36D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C208B749-A02F-40AF-A34C-90A4ECA8E36D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C208B749-A02F-40AF-A34C-90A4ECA8E36D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C208B749-A02F-40AF-A34C-90A4ECA8E36D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8313DDF-8A79-4337-8866-397F9198935F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8313DDF-8A79-4337-8866-397F9198935F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8313DDF-8A79-4337-8866-397F9198935F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8313DDF-8A79-4337-8866-397F9198935F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1EA6FBA6-21F8-4E0A-91E4-D5DE998263DC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F6092FAA-F0A8-4B6D-8CAC-58FD445AC073} = {6B664F07-26A4-4ACD-BF37-E078E8BC5E96}
+		{C208B749-A02F-40AF-A34C-90A4ECA8E36D} = {7996402A-4BF5-46FA-A291-D537AE1E9C41}
+		{C8313DDF-8A79-4337-8866-397F9198935F} = {411EF3B6-39FF-4823-988D-FA9C16ACB98B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23E041AC-F677-4F69-9C04-159E3E12D4A2}
+	EndGlobalSection
+EndGlobal

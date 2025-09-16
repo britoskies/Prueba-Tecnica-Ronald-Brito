@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "RECj97zBvNk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\Unilink.Roulette.Application\\Unilink.Roulette.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\brito\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
+    "C:\\Users\\brito\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "C:\\Users\\brito\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

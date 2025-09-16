@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8313DDF-8A79-4337-8866-397F9198935F}|Unilink.Roulette.Api\\Unilink.Roulette.Api.csproj|c:\\users\\brito\\source\\repos\\unilinkroulette\\unilink.roulette.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8313DDF-8A79-4337-8866-397F9198935F}|Unilink.Roulette.Api\\Unilink.Roulette.Api.csproj|solutionrelative:unilink.roulette.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8313DDF-8A79-4337-8866-397F9198935F}|Unilink.Roulette.Api\\Unilink.Roulette.Api.csproj|c:\\users\\brito\\source\\repos\\unilinkroulette\\unilink.roulette.api\\controllers\\prizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8313DDF-8A79-4337-8866-397F9198935F}|Unilink.Roulette.Api\\Unilink.Roulette.Api.csproj|solutionrelative:unilink.roulette.api\\controllers\\prizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\Unilink.Roulette.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Unilink.Roulette.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\Unilink.Roulette.Api\\Program.cs",
+              "RelativeToolTip": "Unilink.Roulette.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:19:25.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrizeController.cs",
+              "DocumentMoniker": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\Unilink.Roulette.Api\\Controllers\\PrizeController.cs",
+              "RelativeDocumentMoniker": "Unilink.Roulette.Api\\Controllers\\PrizeController.cs",
+              "ToolTip": "C:\\Users\\brito\\source\\repos\\UnilinkRoulette\\Unilink.Roulette.Api\\Controllers\\PrizeController.cs",
+              "RelativeToolTip": "Unilink.Roulette.Api\\Controllers\\PrizeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:29:44.842Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

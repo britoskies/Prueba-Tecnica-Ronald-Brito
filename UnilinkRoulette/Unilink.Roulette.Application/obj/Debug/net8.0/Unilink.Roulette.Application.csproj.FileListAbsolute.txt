@@ -1,0 +1,15 @@
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\bin\Debug\net8.0\Unilink.Roulette.Application.deps.json
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\bin\Debug\net8.0\Unilink.Roulette.Application.dll
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\bin\Debug\net8.0\Unilink.Roulette.Application.pdb
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\bin\Debug\net8.0\Unilink.Roulette.Domain.dll
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\bin\Debug\net8.0\Unilink.Roulette.Domain.pdb
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.csproj.AssemblyReference.cache
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.AssemblyInfoInputs.cache
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.AssemblyInfo.cs
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.csproj.CoreCompileInputs.cache
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink..5B7D3DA1.Up2Date
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.dll
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\refint\Unilink.Roulette.Application.dll
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\Unilink.Roulette.Application.pdb
+C:\Users\brito\source\repos\UnilinkRoulette\Unilink.Roulette.Application\obj\Debug\net8.0\ref\Unilink.Roulette.Application.dll

@@ -1,0 +1,80 @@
+[
+  {
+    "ContainingType": "Unilink.Roulette.Api.Controllers.BalancesController",
+    "Method": "Get",
+    "RelativePath": "api/Balances/{name}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Unilink.Roulette.Application.Dtos.BalanceResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Unilink.Roulette.Api.Controllers.BalancesController",
+    "Method": "Save",
+    "RelativePath": "api/Balances/save",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "Unilink.Roulette.Application.Dtos.BalanceSaveRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Unilink.Roulette.Application.Dtos.BalanceResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Unilink.Roulette.Api.Controllers.PrizeController",
+    "Method": "Calculate",
+    "RelativePath": "api/Prize",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Unilink.Roulette.Application.Dtos.PrizeRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Unilink.Roulette.Api.Controllers.RouletteController",
+    "Method": "Spin",
+    "RelativePath": "api/Roulette/spin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
